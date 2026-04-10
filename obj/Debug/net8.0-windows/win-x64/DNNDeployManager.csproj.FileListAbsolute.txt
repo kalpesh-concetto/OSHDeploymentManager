@@ -1,0 +1,15 @@
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\DNNDeployManager.csproj.AssemblyReference.cache
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\DNNDeployManager.GeneratedMSBuildEditorConfig.editorconfig
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\DNNDeployManager.AssemblyInfoInputs.cache
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\DNNDeployManager.AssemblyInfo.cs
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\DNNDeployManager.csproj.CoreCompileInputs.cache
+d:\OSHDeployment\bin\Debug\net8.0-windows\win-x64\DNNDeployManager.exe
+d:\OSHDeployment\bin\Debug\net8.0-windows\win-x64\DNNDeployManager.deps.json
+d:\OSHDeployment\bin\Debug\net8.0-windows\win-x64\DNNDeployManager.runtimeconfig.json
+d:\OSHDeployment\bin\Debug\net8.0-windows\win-x64\DNNDeployManager.dll
+d:\OSHDeployment\bin\Debug\net8.0-windows\win-x64\DNNDeployManager.pdb
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\DNNDeployManager.dll
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\refint\DNNDeployManager.dll
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\DNNDeployManager.pdb
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\DNNDeployManager.genruntimeconfig.cache
+d:\OSHDeployment\obj\Debug\net8.0-windows\win-x64\ref\DNNDeployManager.dll
